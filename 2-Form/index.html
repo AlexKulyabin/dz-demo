@@ -10,12 +10,22 @@
     <p>Уже есть аккаунт? <a href="#">Войти</a></p>
 
     <form action="#">
-      <input type="text" placeholder="Мой компания" />
-      <input type="text" placeholder="Имя" />
-      <input type="email" placeholder="E-mail" />
+      <label for="company"></label>
+      <input
+        type="text"
+        placeholder="Мой компания"
+        name="company"
+        id="company"
+      />
+      <label for="name"></label>
+      <input type="text" placeholder="Имя" name="name" id="name" />
+      <label for="email"></label>
+      <input type="email" placeholder="E-mail" name="email" id="email" />
       <button>Зарегистрироваться</button>
-      <input type="checkbox" />
-      <p>Я прочитал и принимаю<a href="#">Условия использования</a></p>
+      <label
+        ><input type="checkbox" name="agree" /> Я прочитал и принимаю
+        <a href="#">Условия использования</a></label
+      >
     </form>
   </body>
 </html>
