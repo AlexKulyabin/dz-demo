@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Регистрация</h1>
+    <p id="head">Уже есть аккаунт? <a href="#" id="enter">Войти</a></p>
+
+    <form action="#">
+      <label for="company"></label>
+      <input
+        type="text"
+        placeholder="Мой компания"
+        name="company"
+        id="company"
+      />
+      <label for="name"></label>
+      <input type="text" placeholder="Имя" name="name" id="name" />
+      <label for="email"></label>
+      <input type="email" placeholder="E-mail" name="email" id="email" />
+      <button>Зарегистрироваться</button>
+      <label
+        ><input type="checkbox" name="agree" id="terms" /> Я прочитал и принимаю
+        <a href="#" id="terms-link">Условия использования</a></label
+      >
+    </form>
+  </body>
+</html>
