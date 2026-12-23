@@ -5,14 +5,14 @@ body {
   background-color: #374151;
 }
 
-.header-nav,
-li,
-a {
+li {
+  list-style: none;
+}
+.header-nav__link {
   font-weight: 400;
   font-size: 18px;
   height: 100%;
   color: #ffffff;
-  list-style: none;
   text-decoration: none;
 }
 
