@@ -1,0 +1,44 @@
+body {
+  font-family: "Roboto";
+  font-size: 14px;
+  color: #ffffff;
+  background-color: #374151;
+}
+
+.header-nav,
+li,
+a {
+  font-weight: 400;
+  font-size: 18px;
+  height: 100%;
+  color: #ffffff;
+  list-style: none;
+  text-decoration: none;
+}
+
+.date-text {
+  color: #ffffff99;
+  font-size: 14px;
+}
+
+.h1-hero {
+  font-size: 24px;
+}
+
+.name-author {
+  font-size: 16px;
+}
+
+.developer {
+  font-size: 14px;
+  color: #ffffff99;
+}
+
+.article-intro {
+  font-size: 20px;
+}
+
+.copyright {
+  font-size: 16px;
+  color: #ffffff99;
+}
